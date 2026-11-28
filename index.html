@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover useful websites from around the world. Explore AI, learning, productivity, shopping, entertainment and more.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Linkora — Discover the web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Linkora home"><span class="brand-mark">↗</span><span>linkora<span class="brand-dot">.</span></span></a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#explore">Explore</a><a href="#about">About</a>
+    </nav>
+    <a class="submit-link" href="mailto:hello@yourdomain.com?subject=Suggest%20a%20website">Suggest a site <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> THE INTERNET, ORGANIZED</div>
+      <h1>Find your next<br><span>favorite corner</span> of the web.</h1>
+      <p class="hero-copy">A handpicked directory of useful places on the internet.<br class="desktop-break"> Less searching. More discovering.</p>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search websites, tools, or categories..." autocomplete="off" aria-label="Search websites">
+        <kbd>/</kbd>
+      </div>
+      <div class="quick-tags" id="quickTags">
+        <span>Popular:</span><button data-quick="AI">AI tools</button><button data-quick="Learning">Learning</button><button data-quick="Productivity">Productivity</button>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="siteCount">24</strong><span>curated sites</span></div><i></i>
+        <div><strong>08</strong><span>categories</span></div><i></i>
+        <div><strong>∞</strong><span>things to discover</span></div>
+      </div>
+    </section>
+
+    <section class="directory-section" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow muted">YOUR STARTING POINT</div><h2>Explore the directory</h2></div>
+        <div class="view-note"><span class="live-dot"></span> Links checked at launch</div>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="categoryFilters" aria-label="Filter by category">
+          <button class="filter active" data-category="All">All sites <span>27</span></button>
+          <button class="filter" data-category="AI">AI & tech</button>
+          <button class="filter" data-category="Learning">Learning</button>
+          <button class="filter" data-category="Productivity">Productivity</button>
+          <button class="filter" data-category="Design">Design</button>
+          <button class="filter" data-category="Entertainment">Entertainment</button>
+          <button class="filter" data-category="Shopping">Shopping</button>
+          <button class="filter" data-category="Finance">Finance</button>
+          <button class="filter" data-category="Travel">Travel</button>
+        </div>
+        <label class="sort-label">Sort
+          <select id="sortSelect" aria-label="Sort websites"><option value="featured">Featured</option><option value="az">A to Z</option></select>
+        </label>
+      </div>
+      <div class="results-line"><span id="resultsText">Showing all websites</span><button id="clearFilters" class="clear-btn">Clear filters</button></div>
+      <div class="site-grid" id="siteGrid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden><div class="empty-icon">⌕</div><h3>No matches found</h3><p>Try another search or choose a different category.</p><button id="resetSearch" class="primary-btn">Show all sites</button></div>
+      <p class="disclosure">Some links may be affiliate links in the future. If you purchase through them, Linkora may earn a commission at no extra cost to you. <a href="#disclosure">Learn more</a>.</p>
+    </section>
+
+    <section class="bottom-cta" id="about">
+      <div class="cta-orb">✳</div>
+      <div><div class="eyebrow muted">GOOD LINKS DESERVE TO BE FOUND</div><h2>Know a site we should add?</h2><p>Help make the internet easier to explore. Send us a recommendation.</p></div>
+      <a class="primary-btn" href="mailto:hello@yourdomain.com?subject=Website%20recommendation">Suggest a website <span>↗</span></a>
+    </section>
+    <section class="legal-note" id="disclosure">
+      <strong>Transparency note</strong>
+      <p>Linkora is an independent directory and is not affiliated with the websites listed. External links open in a new tab. We do not currently display paid placements. Add clear labels to any sponsored or affiliate links before publishing them.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">↗</span><span>linkora<span class="brand-dot">.</span></span></a><span>Made for curious minds. © <span id="year"></span> Linkora</span><a href="mailto:hello@yourdomain.com">Contact</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
