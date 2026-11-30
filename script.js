@@ -1,31 +1,50 @@
+
+const categories = [
+  "AI & Automation",
+  "Website & Hosting",
+  "Marketing & Sales",
+  "Freelancing",
+  "Finance",
+  "E-commerce",
+  "Productivity",
+  "Design"
+];
+
 const sites = [
-  {name:"ChatGPT",url:"https://chatgpt.com/",category:"AI",desc:"An AI assistant for writing, learning, brainstorming and problem-solving.",icon:"✳",featured:true},
-  {name:"Google",url:"https://www.google.com/",category:"AI",desc:"Search the web and discover information from across the internet.",icon:"G",featured:true},
-  {name:"Perplexity",url:"https://www.perplexity.ai/",category:"AI",desc:"AI-powered answer engine that helps you research with cited sources.",icon:"P",featured:true},
-  {name:"Claude",url:"https://claude.ai/",category:"AI",desc:"An AI assistant for analysis, writing, coding and thoughtful work.",icon:"✦"},
-  {name:"Gemini",url:"https://gemini.google.com/",category:"AI",desc:"Google's AI assistant for ideas, research and everyday tasks.",icon:"✧"},
-  {name:"Hugging Face",url:"https://huggingface.co/",category:"AI",desc:"Explore machine-learning models, datasets and community-built AI tools.",icon:"🤗"},
-  {name:"Khan Academy",url:"https://www.khanacademy.org/",category:"Learning",desc:"Free lessons and practice across maths, science and more.",icon:"K",featured:true},
-  {name:"Coursera",url:"https://www.coursera.org/",category:"Learning",desc:"Online courses and professional certificates from universities and companies.",icon:"C"},
-  {name:"edX",url:"https://www.edx.org/",category:"Learning",desc:"University-level online courses across a wide range of subjects.",icon:"e"},
-  {name:"MIT OpenCourseWare",url:"https://ocw.mit.edu/",category:"Learning",desc:"Free teaching materials from thousands of MIT courses.",icon:"M"},
-  {name:"Duolingo",url:"https://www.duolingo.com/",category:"Learning",desc:"Build language skills with short, game-like lessons.",icon:"D"},
-  {name:"Wikipedia",url:"https://www.wikipedia.org/",category:"Learning",desc:"A free, collaboratively edited encyclopedia.",icon:"W"},
-  {name:"Notion",url:"https://www.notion.com/",category:"Productivity",desc:"Organize notes, projects, documents and team knowledge.",icon:"N",featured:true},
-  {name:"Trello",url:"https://trello.com/",category:"Productivity",desc:"Manage tasks and projects with flexible visual boards.",icon:"T"},
-  {name:"Google Drive",url:"https://drive.google.com/",category:"Productivity",desc:"Store, share and collaborate on files in the cloud.",icon:"D"},
-  {name:"Todoist",url:"https://todoist.com/",category:"Productivity",desc:"Capture tasks and keep your personal or work plans on track.",icon:"✓"},
-  {name:"Canva",url:"https://www.canva.com/",category:"Design",desc:"Create presentations, graphics, posters and social content.",icon:"C",featured:true},
-  {name:"Figma",url:"https://www.figma.com/",category:"Design",desc:"Collaborate on interface design, prototypes and visual projects.",icon:"F"},
-  {name:"Behance",url:"https://www.behance.net/",category:"Design",desc:"Discover creative portfolios and design inspiration.",icon:"B"},
-  {name:"YouTube",url:"https://www.youtube.com/",category:"Entertainment",desc:"Watch, learn and share videos from creators around the world.",icon:"▶",featured:true},
-  {name:"Spotify",url:"https://open.spotify.com/",category:"Entertainment",desc:"Listen to music, podcasts and audio from around the world.",icon:"♫"},
-  {name:"Amazon",url:"https://www.amazon.com/",category:"Shopping",desc:"Explore a broad online marketplace for products and everyday needs.",icon:"a"},
-  {name:"eBay",url:"https://www.ebay.com/",category:"Shopping",desc:"Shop new, used and collectible items from sellers worldwide.",icon:"e"},
-  {name:"Wise",url:"https://wise.com/",category:"Finance",desc:"Explore international money transfers and multi-currency accounts.",icon:"W"},
-  {name:"Investopedia",url:"https://www.investopedia.com/",category:"Finance",desc:"Learn about investing, markets and personal finance concepts.",icon:"I"},
-  {name:"Skyscanner",url:"https://www.skyscanner.com/",category:"Travel",desc:"Compare flights, hotels and car rentals for trip planning.",icon:"S"},
-  {name:"Booking.com",url:"https://www.booking.com/",category:"Travel",desc:"Search accommodation options around the world.",icon:"B"}
+  {name:"ChatGPT",url:"https://chatgpt.com/",category:"AI & Automation",desc:"AI assistant for business research, writing, planning and daily operations.",icon:"✳",featured:true},
+  {name:"Claude",url:"https://claude.ai/",category:"AI & Automation",desc:"AI assistant for analysis, writing, coding and business workflows.",icon:"✦",featured:true},
+  {name:"Gemini",url:"https://gemini.google.com/",category:"AI & Automation",desc:"Google AI assistant for research, ideas and productivity.",icon:"✧"},
+  {name:"Perplexity",url:"https://www.perplexity.ai/",category:"AI & Automation",desc:"Research engine that provides answers with cited sources.",icon:"P"},
+  {name:"Zapier",url:"https://zapier.com/",category:"AI & Automation",desc:"Automate repetitive tasks by connecting different apps.",icon:"Z"},
+  {name:"Make",url:"https://www.make.com/",category:"AI & Automation",desc:"Build visual workflows and automate business processes.",icon:"M"},
+
+  {name:"WordPress",url:"https://wordpress.org/",category:"Website & Hosting",desc:"Create websites, blogs and online business platforms.",icon:"W",featured:true},
+  {name:"Wix",url:"https://www.wix.com/",category:"Website & Hosting",desc:"Build professional websites using a visual website builder.",icon:"W"},
+  {name:"Hostinger",url:"https://www.hostinger.com/",category:"Website & Hosting",desc:"Web hosting and tools for launching websites.",icon:"H"},
+  {name:"Shopify",url:"https://www.shopify.com/",category:"Website & Hosting",desc:"Create and manage an online store.",icon:"S"},
+
+  {name:"Mailchimp",url:"https://mailchimp.com/",category:"Marketing & Sales",desc:"Email marketing and customer campaign management.",icon:"M"},
+  {name:"HubSpot",url:"https://www.hubspot.com/",category:"Marketing & Sales",desc:"CRM, marketing, sales and customer service tools.",icon:"H",featured:true},
+  {name:"Buffer",url:"https://buffer.com/",category:"Marketing & Sales",desc:"Plan and schedule social media content.",icon:"B"},
+  {name:"Google Analytics",url:"https://analytics.google.com/",category:"Marketing & Sales",desc:"Understand website traffic and visitor behaviour.",icon:"G"},
+
+  {name:"Upwork",url:"https://www.upwork.com/",category:"Freelancing",desc:"Find freelance projects and connect with clients.",icon:"U",featured:true},
+  {name:"Fiverr",url:"https://www.fiverr.com/",category:"Freelancing",desc:"Offer digital services and find freelance professionals.",icon:"F"},
+  {name:"Freelancer",url:"https://www.freelancer.com/",category:"Freelancing",desc:"Discover freelance projects across industries.",icon:"F"},
+
+  {name:"Wise",url:"https://wise.com/",category:"Finance",desc:"International payments and multi-currency financial services.",icon:"W"},
+  {name:"Zoho Books",url:"https://www.zoho.com/books/",category:"Finance",desc:"Accounting and financial management for businesses.",icon:"Z"},
+  {name:"QuickBooks",url:"https://quickbooks.intuit.com/",category:"Finance",desc:"Accounting, invoicing and business bookkeeping.",icon:"Q"},
+
+  {name:"WooCommerce",url:"https://woocommerce.com/",category:"E-commerce",desc:"Build and manage an online store with WordPress.",icon:"W"},
+  {name:"Etsy",url:"https://www.etsy.com/",category:"E-commerce",desc:"Sell handmade, vintage and creative products.",icon:"E"},
+
+  {name:"Notion",url:"https://www.notion.com/",category:"Productivity",desc:"Manage projects, documents, notes and team knowledge.",icon:"N",featured:true},
+  {name:"Trello",url:"https://trello.com/",category:"Productivity",desc:"Organise business projects with visual task boards.",icon:"T"},
+  {name:"Slack",url:"https://slack.com/",category:"Productivity",desc:"Team communication and workplace collaboration.",icon:"S"},
+
+  {name:"Canva",url:"https://www.canva.com/",category:"Design",desc:"Create business graphics, presentations and marketing designs.",icon:"C",featured:true},
+  {name:"Figma",url:"https://www.figma.com/",category:"Design",desc:"Design websites, interfaces and interactive prototypes.",icon:"F"}
 ];
 
 const grid = document.getElementById("siteGrid");
@@ -34,17 +53,59 @@ const filters = document.getElementById("categoryFilters");
 const sortSelect = document.getElementById("sortSelect");
 const resultsText = document.getElementById("resultsText");
 const emptyState = document.getElementById("emptyState");
+const quickTags = document.getElementById("quickTags");
+
 let activeCategory = "All";
+
+function setupFilters() {
+  filters.innerHTML = [
+    `<button class="filter active" data-category="All">All tools</button>`,
+    ...categories.map(category =>
+      `<button class="filter" data-category="${category}">${category}</button>`
+    )
+  ].join("");
+
+  quickTags.innerHTML =
+    `<span>Popular:</span>` +
+    categories.slice(0, 3).map(category =>
+      `<button data-quick="${category}">${category}</button>`
+    ).join("");
+
+  document.querySelector(".hero h1").innerHTML =
+    'Discover tools to<br><span>build your business</span>.';
+
+  document.querySelector(".hero-copy").textContent =
+    "Explore powerful tools to start, manage and grow your business.";
+
+  document.querySelector(".directory-section h2").textContent =
+    "Explore business tools";
+
+  document.querySelector(".eyebrow").textContent =
+    "YOUR BUSINESS TOOLKIT";
+}
 
 function render() {
   const term = searchInput.value.trim().toLowerCase();
+
   let list = sites.filter(site => {
-    const categoryMatch = activeCategory === "All" || site.category === activeCategory;
-    const searchMatch = !term || [site.name, site.category, site.desc].join(" ").toLowerCase().includes(term);
+    const categoryMatch =
+      activeCategory === "All" || site.category === activeCategory;
+
+    const searchMatch =
+      !term || [site.name, site.category, site.desc]
+        .join(" ").toLowerCase().includes(term);
+
     return categoryMatch && searchMatch;
   });
-  if (sortSelect.value === "az") list.sort((a,b) => a.name.localeCompare(b.name));
-  else list.sort((a,b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || a.name.localeCompare(b.name));
+
+  if (sortSelect.value === "az") {
+    list.sort((a, b) => a.name.localeCompare(b.name));
+  } else {
+    list.sort((a, b) =>
+      Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
+      a.name.localeCompare(b.name)
+    );
+  }
 
   grid.innerHTML = list.map(site => `
     <article class="site-card">
@@ -55,50 +116,84 @@ function render() {
       <h3>${escapeHtml(site.name)}</h3>
       <p>${escapeHtml(site.desc)}</p>
       <div class="card-bottom">
-        <a class="visit-link" href="${site.url}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${escapeHtml(site.name)}">Visit website <span>↗</span></a>
+        <a class="visit-link" href="${site.url}" target="_blank"
+          rel="noopener noreferrer">
+          Visit website <span>↗</span>
+        </a>
         <span class="tagline">${site.featured ? "EDITOR'S PICK" : "EXPLORE"}</span>
       </div>
-    </article>`).join("");
+    </article>
+  `).join("");
 
-  resultsText.textContent = `Showing ${list.length} of ${sites.length} websites`;
+  resultsText.textContent =
+    `Showing ${list.length} of ${sites.length} business tools`;
+
   emptyState.hidden = list.length !== 0;
   grid.hidden = list.length === 0;
   document.getElementById("siteCount").textContent = sites.length;
 }
+
 function escapeHtml(value) {
-  return String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+  return String(value).replace(/[&<>"']/g, char =>
+    ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char])
+  );
 }
-searchInput.addEventListener("input", render);
-sortSelect.addEventListener("change", render);
-filters.addEventListener("click", event => {
-  const button = event.target.closest("button[data-category]");
-  if (!button) return;
-  activeCategory = button.dataset.category;
-  filters.querySelectorAll(".filter").forEach(item => item.classList.toggle("active", item === button));
-  render();
-});
-document.getElementById("clearFilters").addEventListener("click", reset);
-document.getElementById("resetSearch").addEventListener("click", reset);
+
 function reset() {
   activeCategory = "All";
   searchInput.value = "";
   sortSelect.value = "featured";
-  filters.querySelectorAll(".filter").forEach(item => item.classList.toggle("active", item.dataset.category === "All"));
+
+  filters.querySelectorAll(".filter").forEach(button =>
+    button.classList.toggle("active", button.dataset.category === "All")
+  );
+
   render();
 }
-document.getElementById("quickTags").addEventListener("click", event => {
+
+searchInput.addEventListener("input", render);
+sortSelect.addEventListener("change", render);
+
+filters.addEventListener("click", event => {
+  const button = event.target.closest("button[data-category]");
+  if (!button) return;
+
+  activeCategory = button.dataset.category;
+
+  filters.querySelectorAll(".filter").forEach(item =>
+    item.classList.toggle("active", item === button)
+  );
+
+  render();
+});
+
+quickTags.addEventListener("click", event => {
   const button = event.target.closest("button[data-quick]");
   if (!button) return;
+
   activeCategory = button.dataset.quick;
   searchInput.value = "";
-  filters.querySelectorAll(".filter").forEach(item => item.classList.toggle("active", item.dataset.category === activeCategory));
+
+  filters.querySelectorAll(".filter").forEach(item =>
+    item.classList.toggle("active", item.dataset.category === activeCategory)
+  );
+
   render();
   document.getElementById("explore").scrollIntoView({behavior:"smooth"});
 });
+
+document.getElementById("clearFilters").addEventListener("click", reset);
+document.getElementById("resetSearch").addEventListener("click", reset);
+
 document.addEventListener("keydown", event => {
-  if (event.key === "/" && !["INPUT","TEXTAREA"].includes(document.activeElement.tagName)) {
-    event.preventDefault(); searchInput.focus();
+  if (event.key === "/" &&
+      !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
+    event.preventDefault();
+    searchInput.focus();
   }
 });
+
 document.getElementById("year").textContent = new Date().getFullYear();
+
+setupFilters();
 render();
